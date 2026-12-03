@@ -1,0 +1,251 @@
+Diabetes Risk Factors & Health Analytics
+
+Project Overview
+
+This project analyzes health-related data to explore diabetes distribution and understand how diabetes prevalence varies across age groups, gender, BMI categories, physical activity, smoking status, and family history.
+
+The project uses Python for data cleaning and exploratory analysis, MySQL for SQL-based analysis, and Power BI for interactive dashboard development.
+
+Project Objectives
+
+Analyze diabetes distribution among patients.
+
+Calculate the overall diabetes percentage.
+
+Study diabetes prevalence across different age groups and genders.
+
+Explore health indicators such as BMI, glucose, blood pressure, and insulin.
+
+Examine diabetes prevalence across lifestyle and family-history categories.
+
+Develop an interactive Power BI dashboard.
+
+Tools & Technologies
+
+Python: Pandas, NumPy, Matplotlib
+
+MySQL: Data storage and SQL analysis
+
+Power BI: Interactive dashboards and data visualization
+
+Excel: Data inspection
+
+GitHub: Project documentation and portfolio
+
+Dataset Description
+
+The project uses a synthetic healthcare dataset containing 500 patient records and 11 columns.
+
+Column
+
+Description
+
+patient_id
+
+Unique patient identifier
+
+age
+
+Patient age
+
+gender
+
+Gender
+
+bmi
+
+Body Mass Index
+
+glucose_level
+
+Glucose level
+
+blood_pressure
+
+Blood pressure
+
+insulin_level
+
+Insulin level
+
+physical_activity
+
+Physical activity level
+
+smoking_status
+
+Smoking status
+
+family_history
+
+Family history of diabetes
+
+diabetes
+
+Diabetes status
+
+Project Workflow
+
+1. Python – Data Cleaning & Exploratory Data Analysis
+
+Loaded the dataset using Pandas.
+
+Checked dataset dimensions and data types.
+
+Identified missing values and duplicate records.
+
+Checked unique patient IDs.
+
+Validated categorical values.
+
+Checked numerical ranges and potential outliers.
+
+Cleaned categorical text values using string operations.
+
+Created age groups using pd.cut().
+
+Performed groupby analysis and calculated percentages.
+
+Created charts to understand diabetes distribution and patterns.
+
+2. MySQL – Data Analysis
+
+Created a MySQL table named analysis_tables.
+
+Performed SQL analysis using:
+
+SELECT and WHERE
+
+GROUP BY and ORDER BY
+
+COUNT, AVG, MIN and MAX
+
+CASE statements
+
+Percentage calculations
+
+Age-group analysis
+
+Gender-based analysis
+
+BMI and health-indicator analysis
+
+Lifestyle and family-history analysis
+
+3. Power BI – Dashboard Development
+
+Created a two-page interactive dashboard.
+
+Page 1 – Diabetes Overview
+
+Total Patients
+
+Diabetic Patients
+
+Diabetes Rate
+
+Average Age
+
+Diabetes Distribution
+
+Diabetes by Gender
+
+Diabetes Percentage by Age Group
+
+Page 2 – Risk Factor Analysis
+
+BMI Category Analysis
+
+Average Glucose Level
+
+Average Blood Pressure
+
+Average Insulin Level
+
+Diabetes Percentage by Physical Activity
+
+Diabetes Percentage by Smoking Status
+
+Diabetes Percentage by Family History
+
+Added Gender and Age Group slicers for interactive filtering.
+
+Key Findings
+
+Total patients: 500
+
+Diabetic patients: 89
+
+Non-diabetic patients: 411
+
+Overall diabetes rate: 17.8%
+
+Age Group Analysis
+
+Age Group
+
+Diabetes Rate
+
+18–30
+
+8.33%
+
+31–40
+
+5.56%
+
+41–50
+
+11.36%
+
+51–60
+
+21.92%
+
+61–70
+
+29.55%
+
+71–80
+
+33.80%
+
+Gender Analysis
+
+Gender
+
+Diabetes Rate
+
+Female
+
+16.17%
+
+Male
+
+19.25%
+
+Business & Analytical Insights
+
+The 71–80 age group recorded the highest diabetes prevalence in this dataset.
+
+The 31–40 age group recorded the lowest prevalence.
+
+Male patients showed a slightly higher diabetes rate than female patients.
+
+Age and gender provide useful dimensions for exploring differences in diabetes prevalence.
+
+The dashboard allows users to explore additional health and lifestyle categories interactively.
+
+Limitations
+
+This project uses a synthetic dataset created for educational and portfolio purposes. The results are descriptive and do not establish medical diagnoses, causal relationships, or clinical conclusions.
+
+Project Outcome
+
+This project demonstrates practical skills in data cleaning, exploratory data analysis, Python, MySQL, SQL querying, DAX, and Power BI dashboard development.
+
+Author
+
+Madhu Bala
+Aspiring Data Analyst
+Skills: Python | SQL | MySQL | Excel | Power BI
